@@ -18,3 +18,4 @@ Each row have two columns, page number and text content. You can find a sample [
 
 The raw text file which has no page break should be named as {bambooName}_RTF.rtf and has to be valid Rich Text Format.
 
+Imported package will be generated in ~/Library/Application Support/ketaka-lite/docs
