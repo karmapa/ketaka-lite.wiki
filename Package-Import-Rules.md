@@ -1,5 +1,5 @@
 There are 3 types of file that KETAKA-Lite handles:
-* PB file, has .xml file extension but it's not actually XML. Only pb tag will be treated as a page breaker, other tags will be stripped.
+* PB file, a customized page break file format with .xml file extension but it does not follow standard XML format. Only pb tag will be treated as a page breaker, other tags will be stripped.
 
 * Raw text file, file with .txt file extension.
 * Image file, standard JPEG.
