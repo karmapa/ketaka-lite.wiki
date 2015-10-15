@@ -2,7 +2,7 @@ There are 3 types of file that KETAKA-Lite handles:
 * PB file, has .xml file extension but it's not actually XML. Only pb tag will be treated as a page breaker, other tags will be stripped.
 
 * Raw text file, file with .txt file extension.
-* Image file, standard jpeg.
+* Image file, standard JPEG.
 
 Several importing scenarios would be:
 * A: Only one raw text file, an untitled bamboo with one page with raw text will be generated.
