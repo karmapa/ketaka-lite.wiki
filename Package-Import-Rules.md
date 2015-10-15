@@ -12,4 +12,8 @@ Several importing scenarios would be:
 * E: PB files and images, an untitled bamboo with pages will be generated. 
 * F: PB files, one text file with or without images, raw text will be stored in program, release to editor when raw text button is clicked.
 
+Notice:
+* Not allow duplicated PB ids to be imported.
+* The program will warn for non-continuous page numbers.
+
 Imported package will be generated in ~/Library/Application Support/ketaka-lite/docs
