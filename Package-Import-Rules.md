@@ -1,21 +1,15 @@
-Below is an example of an import package.
-```
-dulwa
-├── dulwa-001-001b.jpg
-├── dulwa.csv
-├── dulwa.txt
-```
-If you don't have a folder, you can upload files directly.
-The import system will try to find a bamboo name from the given files.
+There are 3 types of file that KETAKA-Lite handles:
+* PB file, has .xml file extension but it's not actually XML. Only pb tag will be treated as a page breaker, other tags will be stripped.
 
-Notice that the folder name should be exactly the same as bamboo name.
-Image file type should be standard JPEG and file extension should be .jpg
-Image filename should consist of bamboo name, volume number and page number.
-For example, `dulwa-001-001b.jpg` is a good one with correct naming.
+* Raw text file, file with .txt file extension.
+* Image file, standard jpeg.
 
-Page break file should be valid CSV file format. Filename should be the same as bamboo name.
-Each row have two columns, page number and text content. You can find a sample [here](https://goo.gl/yvPckY)
-
-The raw text file which has no page break should be named as {bambooName}.txt
+Several importing scenarios would be:
+* A: Only one raw text file, an untitled bamboo with one page with raw text will be generated.
+* B: Only images, an untitled bamboo with image pages will be generated.
+* C: Only images and raw text file, an untitled bamboo with pages will be made and raw text will be put in the first page.
+* D: Only PB files, an untitled bamboo with text pages will be generated.
+* E: PB files and images, an untitled bamboo with pages will be generated. 
+* F: PB files, one text file with or without images, raw text will be stored in program, release to editor when raw text button is clicked.
 
 Imported package will be generated in ~/Library/Application Support/ketaka-lite/docs
