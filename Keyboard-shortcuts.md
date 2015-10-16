@@ -9,4 +9,4 @@
 * Find previous `shift + ctrl + g` or `shift + cmd + g`
 * Replace `shift + ctrl + f` or `cmd + option + f`
 * Replace all `shift + ctrl + r` or `shift + cmd + option + f`
-* Persistent search (dialog doesn't autoclose, enter to find next, shift-enter to find previous) `alt + f`
+* Split page `ctrl + enter`
