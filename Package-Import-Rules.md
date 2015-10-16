@@ -10,7 +10,7 @@ Several importing scenarios would be:
 * C: Only images and a raw text file, an untitled bamboo with pages will be made and raw text will be put in the first page.
 * D: Only PB files, an untitled bamboo with text pages will be generated.
 * E: PB files and images, an untitled bamboo with pages will be generated. 
-* F: PB files, one text file without images, raw text file will be ignored.
+* F: PB files, one text file, no images, raw text file will be ignored.
 * G: Same as F, but with images, raw text file will be ignored.
 
 Notice:
