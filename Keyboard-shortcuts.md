@@ -5,8 +5,8 @@
 * Save the current bamboo `ctrl + s`
 * Switch input method `alt + space`
 * Start searching `ctrl + f ` or ` cmd + f`
-* Find next `ctrl + g ` or ` cmd + g`
-* Find previous `shift + ctrl + g` or `shift + cmd + g`
+* Find next `enter`
+* Find previous `shift + enter`
 * Replace `shift + ctrl + f` or `cmd + option + f`
 * Replace all `shift + ctrl + r` or `shift + cmd + option + f`
 * Split page `ctrl + enter`
