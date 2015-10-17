@@ -8,5 +8,6 @@
 * Find next `enter`
 * Find previous `shift + enter`
 * Replace `shift + ctrl + f` or `cmd + option + f`
+* confirm / reject replace / stop `y` `n` `esc`
 * Replace all `shift + ctrl + r` or `shift + cmd + option + f`
 * Split page `ctrl + enter`
