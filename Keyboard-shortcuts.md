@@ -9,5 +9,5 @@
 * Find previous `shift + enter`
 * Replace `shift + ctrl + f` or `cmd + option + f`
 * confirm / reject replace / stop `y` `n` `esc`
-* Replace all `shift + ctrl + r` or `shift + cmd + option + f`
+* Replace all `shift + enter` while replace window opens
 * Split page `ctrl + enter`
